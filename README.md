@@ -8,8 +8,8 @@ Run your social accounts from Claude. Magic Relay connects Claude to your X, Lin
 - **Publish flow:** checks a post against each platform's rules, saves a draft, gets your OK on the exact text, then publishes or schedules it and confirms it went out.
 - **Analytics readout:** tells you how a post or account is doing, using only the numbers each platform gives.
 - **Inbox triage:** finds the comments, mentions and direct messages that need you, and drafts answers for your approval.
-- **Daily check-in:** a short brief of what's scheduled, what needs you and how recent posts did.
-- **Getting started:** shows what's connected and what to try first. Ask how to begin, or type `/magic-relay:start` in Cowork or Claude Code.
+- **Daily check-in:** a short brief that starts with what stopped while you were away, such as an account to sign in again or a scheduled post that did not go out, then what's scheduled and how recent posts did.
+- **Getting started:** helps you connect your accounts and set up your profile, then shows what to try first. Ask how to begin, or type `/magic-relay:start` in Cowork or Claude Code.
 
 ## Use it
 
@@ -17,7 +17,7 @@ Run your social accounts from Claude. Magic Relay connects Claude to your X, Lin
 2. Connect your social accounts on [magicrelay.com](https://magicrelay.com) by signing in on each platform.
 3. Ask something like "How did my last post do?" or "Draft a post about our new opening hours."
 
-You need a Magic Relay account with an active plan. What Claude can do differs by platform, and Magic Relay says plainly when a platform doesn't allow something. The [setup guide](https://magicrelay.com/docs/claude) has more.
+You need a Magic Relay account. There is no subscription: each action that completes is paid from a balance in dollars, a new account starts with $1, and the [pricing page](https://magicrelay.com/pricing) lists what things cost. What Claude can do differs by platform, and Magic Relay says plainly when a platform doesn't allow something. The [setup guide](https://magicrelay.com/docs/claude) has more.
 
 ## Data
 

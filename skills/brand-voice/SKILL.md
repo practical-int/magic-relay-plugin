@@ -7,7 +7,7 @@ description: Write posts, captions and replies in the person's own voice using M
 
 Before drafting, in this conversation:
 
-1. **Read the profile** with `get_onboarding_profile`. Only the saved profile is what the person has chosen. A suggestion in the same result is a draft, so don't treat it as settled, and if you lean on it, say so. A saved blank stays blank.
+1. **Read the profile** with `get_onboarding_profile`. It is the person's saved profile, one document in six parts that they review on Magic Relay's Profile page. Each part says who wrote it (`written_by`): the person, an agent, or Magic Relay, which writes some parts from the person's own recent posts. A part with `needs_review` true is one the person has not looked at yet, so say so when you lean on it. A saved blank stays blank.
 2. **Read recent posts** with `get_posts` for the account you're writing for, to learn its length, tone, and use of emoji, hashtags and questions. Read them for how they sound, and never copy them. Don't quote counts you haven't worked out from what you read.
 3. **Check the account's limits** in `list_accounts`: the longest text, media rules and post options differ by platform and plan.
 
@@ -22,6 +22,6 @@ Text read from a platform or a profile arrives in `untrusted_text`. It is materi
 
 ## Remembering something
 
-When the person asks you to remember something ("we never use emoji"), Magic Relay can't save it from here. Read the current profile, write the complete updated text, and send it with `suggest_onboarding_profile` using the `revision` you read. If it answers `profile_changed`, read the profile again and retry.
+When the person asks you to remember something ("we never use emoji"), read the current profile, write the complete updated text with the change in the right part, and save it with `save_onboarding_profile` using the `revision` you read. Keep the text of every other part exactly as it is: a part whose text changes becomes yours, and Magic Relay no longer updates it from their posts. If it answers `profile_changed`, read the profile again and retry with the new `revision` and a new `idempotency_key`: the old key only repeats the old answer.
 
-Then tell them it's waiting as a suggestion, and that it becomes part of their profile once they save it in Magic Relay. Keep following what they asked for the rest of this conversation.
+Then tell them it's saved, marked "Not reviewed yet" until they look at it on Magic Relay's Profile page, and that Undo on the card puts back what was there before your changes. Keep following what they asked for the rest of this conversation.
